@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_secondary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/accent_blue"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp">
+
+        <TextView
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:text="&#8249;"
+            android:textColor="@color/text_inverse"
+            android:textSize="28sp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="@drawable/bg_btn_text" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:paddingLeft="8dp"
+            android:text="@string/app_name"
+            android:textColor="@color/text_inverse"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:ellipsize="end" />
+
+        <ImageView
+            android:id="@+id/btn_splash"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:gravity="center"
+            android:src="@mipmap/ic_launcher"
+            android:background="@drawable/bg_btn_text"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="4dp"
+            android:contentDescription="@string/app_name" />
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/content_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout android:id="@+id/btn_recommend"
+                    style="@style/MenuItem">
+                    <ImageView style="@style/MenuItemIcon"
+                        android:src="@drawable/ic_home" />
+                    <TextView style="@style/MenuItemText"
+                        android:text="@string/section_recommend" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btn_popular"
+                    style="@style/MenuItem">
+                    <ImageView style="@style/MenuItemIcon"
+                        android:src="@drawable/ic_hot" />
+                    <TextView style="@style/MenuItemText"
+                        android:text="@string/section_hot" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btn_ranking"
+                    style="@style/MenuItem">
+                    <ImageView style="@style/MenuItemIcon"
+                        android:src="@drawable/ic_ranking" />
+                    <TextView style="@style/MenuItemText"
+                        android:text="@string/ranking" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btn_precious"
+                    style="@style/MenuItem">
+                    <ImageView style="@style/MenuItemIcon"
+                        android:src="@drawable/ic_star" />
+                    <TextView style="@style/MenuItemText"
+                        android:text="@string/precious" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btn_search"
+                    style="@style/MenuItem">
+                    <ImageView style="@style/MenuItemIcon"
+                        android:src="@drawable/ic_search" />
+                    <TextView style="@style/MenuItemText"
+                        android:text="@string/search" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btn_user"
+                    style="@style/MenuItem">
+                    <ImageView style="@style/MenuItemIcon"
+                        android:src="@drawable/ic_user" />
+                    <TextView style="@style/MenuItemText"
+                        android:text="@string/user_info" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/btn_history"
+                    style="@style/MenuItem">
+                    <ImageView style="@style/MenuItemIcon"
+                        android:src="@drawable/ic_history" />
+                    <TextView style="@style/MenuItemText"
+                        android:text="@string/history" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </FrameLayout>
+
+</LinearLayout>

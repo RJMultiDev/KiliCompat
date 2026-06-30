@@ -1,0 +1,8 @@
+rj.kilicompat.app-appcompat-v7-25.2.0-0 /home/rj/.gradle/caches/9.3.0/transforms/73a2136aa6ce50698d652aae32831678/transformed/appcompat-v7-25.2.0/res
+rj.kilicompat.app-pngs-1 /home/rj/KiliCompat/app/build/generated/res/pngs/debug
+rj.kilicompat.app-updated_navigation_xml-2 /home/rj/KiliCompat/app/build/generated/updated_navigation_xml/debug
+rj.kilicompat.app-packageDebugResources-3 /home/rj/KiliCompat/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+rj.kilicompat.app-packageDebugResources-4 /home/rj/KiliCompat/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+rj.kilicompat.app-debug-5 /home/rj/KiliCompat/app/build/intermediates/merged_res/debug/mergeDebugResources
+rj.kilicompat.app-debug-6 /home/rj/KiliCompat/app/src/debug/res
+rj.kilicompat.app-main-7 /home/rj/KiliCompat/app/src/main/res

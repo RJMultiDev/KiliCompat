@@ -1,0 +1,1 @@
+-keep class rj.kilicompat.KiliCompatApp { <init>(); }

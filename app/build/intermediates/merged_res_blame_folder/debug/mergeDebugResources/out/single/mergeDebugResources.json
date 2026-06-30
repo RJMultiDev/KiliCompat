@@ -1,0 +1,450 @@
+[
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_ic_launcher.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_launcher_foreground.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_rank_1.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_rank_1.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_tag.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_tag.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_ranking.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_ranking.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_user.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_user.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_ic_face_default.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/ic_face_default.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_logo.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_logo.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_home.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_home.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_card.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_hot.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_hot.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_tune.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_tune.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_btn_text.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_btn_text.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_launcher_foreground.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_search.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_search.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_search.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_search.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_tune.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_tune.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_tune.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_tune.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_hot.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_hot.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_home.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_home.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_close.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_close.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_menu_item.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_menu_item.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_logo.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_logo.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_user_info.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_user_info.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_item_ranking_video_card.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/item_ranking_video_card.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_view_video_card.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/view_video_card.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_history.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_history.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_tune.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_tune.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_close.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_close.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_btn_copy.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_btn_copy.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_close.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_close.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_history.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_history.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_home.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_home.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_search.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_search.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_history.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_history.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_star.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_star.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_close.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_close.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_include_toolbar.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/include_toolbar.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_search.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_search.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_splash.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_btn_browser.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_btn_browser.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_star.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_star.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_star.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_star.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_btn_follow.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_btn_follow.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_tune.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_tune.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_home.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_home.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_menu.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_menu.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_user.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_user.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_rank_2.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_rank_2.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_history.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_history.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_search.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_search.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_tune.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_tune.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_cover_placeholder.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_cover_placeholder.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_view_error.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/view_error.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_ranking.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_ranking.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_user.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_user.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_hot.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_hot.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_logo.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_logo.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_hot.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_hot.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_user.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_user.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_history.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_history.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_logo.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_logo.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_search.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_search.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_star.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_star.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_rank_n.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_rank_n.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_star.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_star.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_star.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_star.png"
+    },
+    {
+        "merged": "rj.kilicompat.app-debug-4:/layout_activity_list_base.xml.flat",
+        "source": "rj.kilicompat.app-main-6:/layout/activity_list_base.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_home.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_home.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_search.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_search.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_history.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_history.png"
+    },
+    {
+        "merged": "rj.kilicompat.app-debug-4:/layout_include_toolbar.xml.flat",
+        "source": "rj.kilicompat.app-main-6:/layout/include_toolbar.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_hot.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_hot.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_catch.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_catch.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_view_loading.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/view_loading.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_logo.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_logo.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_ranking.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_ranking.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_close.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_close.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_history.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_history.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_ranking.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_ranking.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_tune.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_tune.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_item_history_card.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/item_history_card.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_user.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_user.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_rank_3.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_rank_3.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_logo.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_logo.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_star.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_star.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_item_related_video.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/item_related_video.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_splash_background.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/splash_background.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_history.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_history.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_logo.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_logo.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_home.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_home.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_user.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_user.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_hot.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_hot.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable_bg_search_input.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/drawable/bg_search_input.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_video_info.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_video_info.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-ldpi_ic_home.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-ldpi/ic_home.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_login.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxhdpi_ic_hot.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxhdpi/ic_hot.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-mdpi_ic_ranking.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-mdpi/ic_ranking.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xxxhdpi_ic_ranking.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xxxhdpi/ic_ranking.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_user.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_user.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_search.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_search.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/layout_activity_list_base.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-main-6:/layout/activity_list_base.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-hdpi_ic_close.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-hdpi/ic_close.png"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-anydpi-v21_ic_ranking.xml.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-anydpi-v21/ic_ranking.xml"
+    },
+    {
+        "merged": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-debug-4:/drawable-xhdpi_ic_close.png.flat",
+        "source": "/home/rj/.gradle/daemon/9.3.0/rj.kilicompat.app-pngs-1:/drawable-xhdpi/ic_close.png"
+    }
+]
